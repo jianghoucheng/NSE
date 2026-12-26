@@ -45,3 +45,7 @@ This command runs an evaluation script for the NSE algorithm using the Llama3-8b
 
 ## Acknowledgment
 Our code is based on  [``MEMIT``](https://github.com/kmeng01/memit.git).
+
+## Supplementary Experiment Scripts and Logs
+
+Multi-GPU experiment scripts (`supplement/run_8gpu_nse.py`, `supplement/summarize_kv.py`, `supplement/aggregate_cases.py`) and 8-GPU key/value cache logs (`logs/kv_8gpu/`) for CounterFact and ZsRE are provided in this repository. See [`supplement/README.md`](supplement/README.md) for usage instructions.
